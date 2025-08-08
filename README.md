@@ -8,7 +8,7 @@ Build & Deploy a Blockchain Health Insurance DApp | Solidity, Next.js, Tailwind 
 
 #### Setup Video
 
-- [Final Code Setup video]()
+- [Final Code Setup video](https://youtu.be/S196TyHFlqQ?si=QvlKF1JFOUTPHA7c)
 
 ## Project Overview
 
